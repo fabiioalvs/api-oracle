@@ -1,0 +1,18 @@
+{
+  "name": "api-oracle",
+  "version": "1.0.0",
+  "description": "API simples para executar queries no Oracle Database",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["oracle", "api", "database"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "oracledb": "^6.3.0",
+    "dotenv": "^16.3.1"
+  }
+}
